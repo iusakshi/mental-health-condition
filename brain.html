@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindEase – Student Mental Wellness</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #f8fcfa; color: #333; overflow-x: hidden; }
+
+    /* NAVIGATION */
+    header {
+      position: fixed;
+      width: 100%;
+      background: rgba(79, 124, 172, 0.95);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 1000;
+    }
+    header h1 { font-size: 1.5rem; letter-spacing: 1px; }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #c8f7f4; }
+
+    /* HERO */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1527772834506-74b2f2d97ca4?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 0 20px;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      margin-bottom: 20px;
+    }
+    .hero p {
+      max-width: 600px;
+      font-size: 1.2rem;
+      background: rgba(0,0,0,0.4);
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+
+    /* ABOUT */
+    section {
+      padding: 80px 10%;
+    }
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+    .about img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .about-text { flex: 1; }
+    .about-text h2 { color: #4f7cac; margin-bottom: 15px; }
+    .about-text p { font-size: 1.1rem; line-height: 1.7; color: #555; }
+
+    /* RESOURCES */
+    .resources {
+      background: #e7f4f1;
+      border-radius: 25px;
+      padding: 60px 40px;
+    }
+    .resources h2 {
+      text-align: center;
+      color: #4f7cac;
+      margin-bottom: 40px;
+    }
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card h3 { color: #4f7cac; margin-bottom: 10px; }
+
+    /* MOOD CHECKER */
+    .mood-checker {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .mood-checker h2 { color: #4f7cac; margin-bottom: 15px; }
+    .mood-checker input {
+      width: 70%;
+      max-width: 400px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin: 10px 0;
+    }
+    .mood-checker button {
+      background: #4f7cac;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .mood-checker button:hover { background: #3b5f7a; }
+    #result {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: #333;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #4f7cac;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .about { flex-direction: column; text-align: center; }
+      .hero h2 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MindEase</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#resources">Resources</a>
+      <a href="#mood">Mood Checker</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Your Mind Matters 💚</h2>
+    <p>A safe space for students to find peace, balance, and emotional support. Let’s grow stronger together.</p>
+  </section>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Mental wellness">
+    <div class="about-text">
+      <h2>About MindEase</h2>
+      <p>MindEase is a student-friendly mental health platform designed to promote emotional well-being, reduce stress, and encourage open communication. Whether you’re dealing with anxiety, academic pressure, or self-doubt — we’re here to help you feel understood and supported.</p>
+    </div>
+  </section>
+
+  <section class="resources" id="resources">
+    <h2>Explore Wellness Resources 🌿</h2>
+    <div class="resource-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Meditation">
+        <h3>Mindfulness Meditation</h3>
+        <p>Learn to stay calm and focus your thoughts through guided mindfulness sessions.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600181954051-bc7b9b6dcf1e?auto=format&fit=crop&w=800&q=80" alt="Journal">
+        <h3>Daily Reflection</h3>
+        <p>Write your thoughts and emotions to understand yourself better and reduce anxiety.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=80" alt="Yoga">
+        <h3>Yoga & Relaxation</h3>
+        <p>Stretch your body and mind with yoga routines tailored for stress relief.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mood-checker" id="mood">
+    <h2>💬 How Are You Feeling Today?</h2>
+    <input type="text" id="moodInput" placeholder="Type your mood... (happy, stressed, tired)" />
+    <br>
+    <button onclick="checkMood()">Get Suggestion</button>
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    © 2025 MindEase | Made with 💚 for Students' Mental Wellness
+  </footer>
+
+  <script>
+    function checkMood() {
+      const mood = document.getElementById('moodInput').value.toLowerCase();
+      const result = document.getElementById('result');
+
+      if (!mood) {
+        result.innerHTML = "✨ Please type your mood above.";
+        return;
+      }
+
+      let msg = "";
+      if (mood.includes("sad") || mood.includes("down")) {
+        msg = "💛 It's okay to feel low. Try listening to your favorite song or talking to a friend.";
+      } else if (mood.includes("anxious") || mood.includes("stressed")) {
+        msg = "🌿 Take a deep breath. Try a 5-minute meditation — you’ve got this.";
+      } else if (mood.includes("happy") || mood.includes("good")) {
+        msg = "🌞 That’s wonderful! Spread that positivity around.";
+      } else if (mood.includes("tired")) {
+        msg = "😴 Rest matters. Drink water and take a short break.";
+      } else {
+        msg = "🪷 Thanks for sharing. Remember to be kind to yourself today.";
+      }
+
+      result.innerHTML = msg;
+    }
+  </script>
+</body>
+</html>
